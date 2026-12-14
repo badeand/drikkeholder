@@ -13,7 +13,7 @@ set -euo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 
 export FCSTD="${FCSTD:-$REPO/freecad/Drikkeholder.FCStd}"
-export OUT_DIR="${OUT_DIR:-$REPO/freecad/render/angles}"
+export OUT_DIR="${OUT_DIR:-$REPO/render}"
 export ANGLES="${ANGLES:-12}"
 export WIDTH="${WIDTH:-1600}"
 export HEIGHT="${HEIGHT:-1200}"
